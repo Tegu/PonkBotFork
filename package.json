@@ -30,7 +30,7 @@
     "chalk":                "4.1.2",
     "compression":          "latest",
     "connect-flash":        "latest",
-    "connect-session-knex": "latest",
+    "connect-session-knex": "4.0.2",
     "cookie-parser":        "latest",
     "express":              "latest",
     "express-session":      "latest",
